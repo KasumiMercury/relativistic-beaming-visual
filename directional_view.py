@@ -6,9 +6,10 @@ app = marimo.App(width="medium")
 
 @app.cell
 def _():
+    import marimo as mo
     import numpy as np
     import matplotlib.pyplot as plt
-    return np, plt
+    return mo, np, plt
 
 
 @app.cell
